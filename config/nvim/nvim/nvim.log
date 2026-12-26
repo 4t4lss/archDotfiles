@@ -1,0 +1,2 @@
+ERR 2026-11-18T19:40:59.675 ?.95       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.atlas
+ERR 2026-11-18T20:16:09.798 ?.96       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.atlas

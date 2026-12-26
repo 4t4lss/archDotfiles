@@ -76,7 +76,7 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -88,16 +88,19 @@ source $ZSH/oh-my-zsh.sh
 # export LANG=en_US.UTF-8
 
 # Preferred editor for local and remote sessions
-# if [[ -n $SSH_CONNECTION ]]; then
-#   export EDITOR='vim'
-# else
-#   export EDITOR='nvim'
-# fi
+if [[ -n $SSH_CONNECTION ]]; then
+  export EDITOR='nvim'
+else
+  export EDITOR='vim'
+fi
 
 # Compilation flags
 # export ARCHFLAGS="-arch $(uname -m)"
 
 export PATH="$HOME/.cargo/bin:$PATH"
+export PATH="/home/atlas/.local/bin:$PATH"
+export JAVA_HOME="/usr/lib/jvm/java-27-openjdk"
+export PATH="$JAVA_HOME/bin:$HOME/.local/share/nvim/mason/bin:$PATH"
 
 # Set personal aliases, overriding those provided by Oh My Zsh libs,
 # plugins, and themes. Aliases can be placed here, though Oh My Zsh
@@ -139,6 +142,26 @@ export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
 
 #cd shortcuts
-hash -d dsa=~/coding/dsaPractice/
-hash -d hypr=~/.config/hypr/
-hash -d nvim=~/.config/nvim/
+hash -d dsa=~/coding/dsaAssignments
+hash -d hypr=~/.config/hypr
+hash -d nvim=~/.config/nvim
+
+#better find keymaps
+bindkey '^P' up-line-or-beginning-search
+bindkey '^N' down-line-or-beginning-search
+
+# Minimalist Syntax Highlighting
+typeset -A ZSH_HIGHLIGHT_STYLES
+ZSH_HIGHLIGHT_STYLES[command]='none'
+ZSH_HIGHLIGHT_STYLES[builtin]='none'
+ZSH_HIGHLIGHT_STYLES[alias]='none'
+ZSH_HIGHLIGHT_STYLES[function]='none'
+ZSH_HIGHLIGHT_STYLES[reserved-word]='none'
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=red'
+
+#secrets
+if [[ -f "$HOME/.env" ]]; then
+    set -a
+    source "$HOME/.env"
+    set +a
+fi

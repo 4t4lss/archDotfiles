@@ -53,7 +53,7 @@ hl.layer_rule({
     name  = "notification-animations",
     match = { namespace = "swaync-control-center" },
     animation = "slide top",
-    dim_around = false
+    dim_around = true
 })
 hl.workspace_rule({
     workspace = "1",

@@ -1,7 +1,7 @@
 return {
     "mason-org/mason-lspconfig.nvim",
     opts = {
-        ensure_installed = { "lua_ls", "clangd", "pyright", "neocmake"},
+        ensure_installed = { "lua_ls", "clangd", "pyright", "neocmake", "jdtls"},
     },
     dependencies = {
         { "mason-org/mason.nvim", opts = {} },

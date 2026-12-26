@@ -15,12 +15,12 @@ vim.opt.clipboard = "unnamedplus"
 ---- LINENUMBERS ----
 ---------------------
 vim.o.number = true
-vim.o.relativenumber = true
+vim.o.relativenumber = false
 
 ---------------------
 ------- THEME -------
 ---------------------
-vim.cmd("colorscheme onedark_dark")
+--vim.cmd("colorscheme onedark_dark")
 vim.opt.termguicolors = true
 
 ---------------------
@@ -61,3 +61,21 @@ vim.diagnostic.config({
     },
   },
 })
+
+--misc
+vim.o.winborder = "rounded"
+
+vim.opt.completeopt = { "menuone", "noinsert", "noselect" }
+
+vim.keymap.set("i", "<Tab>", function()
+  if vim.fn.pumvisible() == 1 then
+    return "<C-n>" -- Move down the list without inserting
+  end
+  local col = vim.fn.col(".") - 1
+  if col == 0 or vim.fn.getline("."):sub(col, col):match("%s") then
+    return "<Tab>" -- Normal indent if at start of line or after space
+  end
+  -- Use "<C-x><C-o>" for LSP functions/vars, or "<C-n>" for buffer words
+  return "<C-x><C-o>"
+end, { expr = true })
+

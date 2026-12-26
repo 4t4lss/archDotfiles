@@ -59,7 +59,7 @@ return {
                     -- indicator_selected = {},
                     fill = {
                         -- fg = '#434C5E',
-                        bg = '#000000'
+                        bg = '#101010'
                     },
                 },
             }

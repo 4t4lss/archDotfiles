@@ -5,7 +5,7 @@
     font:   "Montserrat 12";
 
     //background color
-    bg0:    rgba(60, 60, 60, 0.6);
+    bg0:    #1b1b1b;
     //for "message" whatever that means
     bg1:    #000008B2;
     //hightlight color over selected item(s)

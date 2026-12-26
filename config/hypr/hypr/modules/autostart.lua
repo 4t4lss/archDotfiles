@@ -20,9 +20,9 @@ hl.on("hyprland.start", function ()
     -- hl.exec_cmd("hyprlock")
 
     --desktop apps
-    hl.exec_cmd("kitty")
     hl.exec_cmd("firefox")
     hl.exec_cmd("[workspace special:music silent] thunderbird")
+    hl.exec_cmd("[workspace special:coding silent] kitty")
 
     --authentication and scripts
     hl.exec_cmd("systemctl --user start hyprpolkitagent")

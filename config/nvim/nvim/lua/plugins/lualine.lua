@@ -34,15 +34,27 @@ return {
                 theme = bubbles_theme,
                 component_separators = '',
                 section_separators = { left = '', right = '' },
+                globalstatus = true,
             },
             sections = {
-                lualine_a = { { 'mode', separator = { left = '' }, right_padding = 2 } },
-                lualine_b = { 'filename', 'branch' },
+                lualine_a = {{ 'mode', separator = { left = '' }, right_padding = 2 } },
+                lualine_b = {'filename', 'branch' },
                 lualine_c = {
-                    '%=', --[[ add your center components here in place of this comment ]]
+                    '%=', 'diff'--[[ add your center components here in place of this comment ]]
                 },
-                lualine_x = {},
-                lualine_y = { 'filetype', 'progress' },
+                lualine_x = {'diagnostics', },
+                lualine_y = {
+                    'filetype',
+                    'progress',
+                    {
+                        'fileformat',
+                        symbols = {
+                            unix = '',
+                            dos = '',
+                            mac = '',
+                        },
+                    },
+                },
                 lualine_z = {
                     { 'location', separator = { right = '' }, left_padding = 2 },
                 },

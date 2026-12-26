@@ -10,6 +10,8 @@ return {
             "markdown",
             "markdown_inline",
             "bash",
+            'r',
+            'java',
         },
         highlight = { enable = true },
         indent = { enable = true },

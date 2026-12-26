@@ -1,6 +1,6 @@
 /* Palette Definitions */
 @define-color text-main          #dae0f5;
-@define-color pill-bg            rgba(60, 60, 60, 0.6);
+@define-color pill-bg            #1b1b1b;
 @define-color ws-bg              rgba(75, 75, 75, 0.8);
 @define-color active-ws-bg       #313244;
 @define-color ws-hover-bg        #11111b;
@@ -12,6 +12,7 @@
     /* `otf-font-awesome` and SpaceMono Nerd Font are required to be installed for icons */
     font-family: "Fira Sans Semibold", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
     font-size: 15px;
+    min-height: 0;
     transition: background-color .3s ease-out;
 }
 
@@ -30,22 +31,22 @@ window#waybar.external-bar #workspaces button.active {
 
 .modules-left{
     background: @pill-bg;
-    margin: 0px 0px 5px 0px;
+    margin: 0px 0px 4px 0px;
     padding: 0 1px;
-    border-radius: 0px 0px 15px 0px;
+    border-radius: 0px 0px 11px 0px;
 }
 .modules-center{
     background: @pill-bg;
-    margin: 0px 0px 10px 0px;
+    margin: 0px 0px 7px 0px;
     padding: 0 1px;
-    border-radius: 0px 0px 15px 15px;
+    border-radius: 0px 0px 11px 11px;
 }
 .modules-right
 {
     background: @pill-bg;
-    margin: 0px 0px 5px 0px;
+    margin: 0px 0px 4px 0px;
     padding: 0 1px;
-    border-radius: 0px 0px 0px 15px;
+    border-radius: 0px 0px 0px 11px;
 }
 
 #window,
@@ -70,7 +71,8 @@ window#waybar.external-bar #workspaces button.active {
 #language,
 #mpd {
     padding: 0 5px;
-    border-radius: 15px;
+    margin: 0;
+    border-radius: 11px;
 }
 
 #window:hover,
@@ -104,10 +106,13 @@ window#waybar.external-bar #workspaces button.active {
     SpaceMono Nerd Font,
     feather;
   font-weight: 900;
-  font-size: 13pt;
+  font-size: 10pt;
   color: @text-main;
-  border:none;
-  border-radius: 15px;
+  border: none;
+  border-radius: 11px;
+  min-height: 0;
+  padding: 2px 5px;
+  margin: 0;
 }
 
 #workspaces button.active {
@@ -121,9 +126,9 @@ window#waybar.external-bar #workspaces button.active {
 }
 
 #custom-arch {
-    margin-left: 5px;
-    padding: 0 10px;
-    font-size: 25px;
+    margin-left: 4px;
+    padding: 0 8px;
+    font-size: 19px;
     transition: color .5s;
 }
 #custom-arch:hover {

@@ -42,12 +42,12 @@
         }
     },
     "pulseaudio": {
-        "format": "{icon} {volume}%",
-        "format-bluetooth": "{icon} {volume}%  {format_source}",
-        "format-bluetooth-muted": " {icon} {format_source}",
-        "format-muted": "󰝟 {format_source}",
+        "format": "{icon} {volume}% {format_source}",
+        "format-bluetooth": " {volume}% {format_source}",
+        "format-bluetooth-muted": "{format_source}",
+        "format-muted": " {format_source}",
         "format-source": " {volume}%",
-        "format-source-muted": "",
+        "format-source-muted": "",
         "format-icons": {
             "headphone": "",
             "hands-free": "",
@@ -62,19 +62,19 @@
     "backlight":{
         "device": "intel_backlight",
         "format": "₁{icon} {percent}%",
-        "format-icons": ["󰃞", "󰃟", "󰃠"],
+        "format-icons": ["󰃞", "󰃟", "󰃠"]
     },
     "backlight#screenpad":{
         "device": "card1-eDP-2-backlight",
         "format": "₂{icon} {percent}%",
-        "format-icons": ["󰃞", "󰃟", "󰃠"],
+        "format-icons": ["󰃞", "󰃟", "󰃠"]
     },
     "network": {
         "format-wifi": "  {essid}({signalStrength}%)",
         "format-ethernet": "{ipaddr}/{cidr} ",
         "tooltip-format": "{ifname} via {gwaddr} ",
         "format-linked": "{ifname} (No IP) ",
-        "format-disconnected": "Disconnected ⚠",
+        "format-disconnected": "Disconnected ⚠"
 	 
     },
     "cpu": {

@@ -8,6 +8,7 @@ hl.config({
         kb_layout  = "us",
         kb_variant = "",
         kb_options = "caps:swapescape,fkeys:basic_13-24",
+        -- kb_options = "fkeys:basic_13-24",
         kb_rules   = "",
         repeat_rate = 45,
         repeat_delay = 200,

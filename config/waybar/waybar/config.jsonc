@@ -41,7 +41,7 @@
         "layer": "top",
         "position": "top",
         "mode": "dock",
-        "height": 42,
+        "height": 25,
         "spacing": 3,
         "modules-left": [
             "custom/arch",
